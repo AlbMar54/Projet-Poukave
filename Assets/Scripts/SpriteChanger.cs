@@ -7,31 +7,32 @@ public class SpriteChanger : MonoBehaviour
 {
     // Start is called before the first frame update
     public List<Sprite> SpritesList;
-    int currentIndexList;
-    public Image image;
+    int randomSprite;
+    Image image;
     void Start()
     {
-        
-             
+        image = GetComponent<Image>();
+
     }
 
     // Update is called once per frame
     void Update()
     {
-        }
-
-    public void ChangeSprite() 
-    {
-        if (currentIndexList == 0)
-        {
-            image.sprite = SpritesList[1];
-            currentIndexList = 1;
-        }
-        
-        else
-        {
-            image.sprite = SpritesList[0];
-            currentIndexList = 0;
-        }
     }
+
+    public void ChangeSprite()
+    {
+        randomSprite = UnityEngine.Random.Range(1, SpritesList.Count);
+        image.sprite = SpritesList[randomSprite];
+       Invoke("BaseSprite", 1);
+    }
+
+    private void BaseSprite()
+    {
+        image.sprite = SpritesList[0];
+    }
+
+
 }
+        
+      

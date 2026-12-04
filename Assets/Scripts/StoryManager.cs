@@ -7,21 +7,24 @@ using UnityEngine;
 
 public class StoryManager : MonoBehaviour
 {
-    public AnswerChecker answerChecker;
     public FontManager fontManager;
-    public SpriteChanger spriteChanger;
+    public SpriteChanger spriteChangerComrade;
+    public SpriteChanger spriteChangerGoulag;
     public TextAsset storycsv;
     public TextMeshProUGUI textSpeakerUp;
     public TextMeshProUGUI textSpeakerDown;
+    public ScoreCalculator scoreCalculator;
     float textSpeedSpeakerUp;
     float textSpeedSpeakerDown;
     string[,] storyGrid;
     int indexSpeakerUp;
+    int totalStoryDuray;
     int indexSpeakerDown;
     string trueAnswer;
     float timerBeforeChangingDialog;
     int randomStory;
     int randomStoryIndex;
+    int storyDifficulty;
     List<int> storyIndexList = new List<int>();
     ActiveSpeaker activeSpeaker = ActiveSpeaker.ActiveSpeakerUp;
 
@@ -107,11 +110,12 @@ public class StoryManager : MonoBehaviour
         print("randomStory =" + randomStory);
         textSpeedSpeakerUp = float.Parse(storyGrid[7, indexSpeakerUp]);
         textSpeedSpeakerDown = float.Parse(storyGrid[12, indexSpeakerDown]);
-        textSpeedSpeakerUp = textSpeedSpeakerDown / 10; // à retirer après testing
-        textSpeedSpeakerDown = textSpeedSpeakerDown / 10; // à retirer après testing
+        textSpeedSpeakerUp = textSpeedSpeakerDown / 8; // à retirer après testing
+        textSpeedSpeakerDown = textSpeedSpeakerDown / 8; // à retirer après testing
         fontManager.GivingTextFont(randomStory);
         trueAnswer= storyGrid[4, randomStory];
-        
+        storyDifficulty = int.Parse(storyGrid[1, randomStory]);
+        totalStoryDuray = int.Parse(storyGrid[19, randomStory]);
         DisplayText();
 
     }
@@ -171,32 +175,29 @@ public class StoryManager : MonoBehaviour
     }
 
 
-    public void GivenAnswerGoulag()
+    public void GivenAnswer(bool isComradeButton)
     {
-        if (trueAnswer == "Traître")
+        
+        if (isComradeButton == true ^ trueAnswer == "Traître")
         {
-            answerChecker.CheckAnswer("Correct");
+            scoreCalculator.CalculateScore("Correct",storyDifficulty, totalStoryDuray);
         }
         else
         {
-            answerChecker.CheckAnswer("Incorrect");
+            scoreCalculator.CalculateScore("Incorrect",storyDifficulty, totalStoryDuray);
         }
-    }
 
-      public void GivenAnswerCamarade()
+        if (isComradeButton == true)
         {
-            spriteChanger.ChangeSprite();
-            if (trueAnswer == "Traître")
-            {
-                answerChecker.CheckAnswer("Incorrect");
-            }
-            else
-            {
-                answerChecker.CheckAnswer("Correct");
-            }
-
-
+            spriteChangerComrade.ChangeSprite();
         }
+
+        else
+        {
+            spriteChangerGoulag.ChangeSprite();
+        }
+    
+    }
 }
 
 
