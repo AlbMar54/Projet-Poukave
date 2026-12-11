@@ -27,6 +27,7 @@ public class StoryManager : MonoBehaviour
     int storyDifficulty;
     List<int> storyIndexList = new List<int>();
     ActiveSpeaker activeSpeaker = ActiveSpeaker.ActiveSpeakerUp;
+    public SoundManager soundManager;
 
     // Start is called before the first frame update
     void Start()
@@ -135,9 +136,6 @@ public class StoryManager : MonoBehaviour
                 ChangeStory();
             }
 
-
-
-            //ajouter son raccroche
             //calculer score
         }
 
@@ -178,6 +176,10 @@ public class StoryManager : MonoBehaviour
     public void GivenAnswer(bool isComradeButton)
     {
         
+        if (isComradeButton == false)
+        {
+            soundManager.PlaySound("phoneHangUp");
+        }
         if (isComradeButton == true ^ trueAnswer == "Traître")
         {
             scoreCalculator.CalculateScore("Correct",storyDifficulty, totalStoryDuray);

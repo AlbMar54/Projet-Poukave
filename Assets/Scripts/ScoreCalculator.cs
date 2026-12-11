@@ -10,7 +10,7 @@ public class ScoreCalculator : MonoBehaviour
     public TextMeshProUGUI scoreDisplayText;
     int timer;
     public StoryManager storyManager;
-    int score = 100;
+    float score = 100;
 
     // Start is called before the first frame update
     void Start()
@@ -34,6 +34,7 @@ public class ScoreCalculator : MonoBehaviour
     public void ResetTimer()
     {
         timer = 0;
+        
 
 
     }
@@ -43,17 +44,26 @@ public class ScoreCalculator : MonoBehaviour
         if (CorrectOrIncorrect == "Correct")
 
         {
-            score = score + (100 * storyDifficulty) * ((1 - (timer / totalStoryDuray)));
-            print(score);
-            scoreDisplayText.text = "Bonne réponse ! Score :" + score.ToString();
+            score = score + ((storyDifficulty*100) * (1 - (timer / (totalStoryDuray/ 1.3f)))); //TOREMOVE
+            scoreDisplayText.text = "Bonne réponse ! Score : " + score.ToString();
             storyManager.ChangeStory();
             ResetTimer();
         }
         else
         {
-            score = score - ((100 * storyDifficulty) / 2);
-            print(score);
-            scoreDisplayText.text = "Mauvais réponse ! Score :" + score.ToString();
+            if (storyDifficulty == 1)
+                score = score - 50 ; //la moitié du gain total possible
+
+            if (storyDifficulty == 2)
+                score = score - 100; 
+
+            if (storyDifficulty == 3)
+                score = score - 150;
+
+            if (score < 0)
+                score = 0;
+
+            scoreDisplayText.text = "Mauvais réponse ! Score : " + score.ToString();
             storyManager.ChangeStory();
             ResetTimer();
         }
