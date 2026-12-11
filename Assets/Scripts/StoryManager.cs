@@ -68,7 +68,7 @@ public class StoryManager : MonoBehaviour
             yield return new WaitForSeconds(delayDuration);
             //mettre son dialogue
         }
-        Invoke("ChangeSpeaker", 1);
+        Invoke("ChangeSpeaker", 3);
     }
     public void ChangeSpeaker()
     {
@@ -111,8 +111,8 @@ public class StoryManager : MonoBehaviour
         print("randomStory =" + randomStory);
         textSpeedSpeakerUp = float.Parse(storyGrid[7, indexSpeakerUp]);
         textSpeedSpeakerDown = float.Parse(storyGrid[12, indexSpeakerDown]);
-        textSpeedSpeakerUp = textSpeedSpeakerDown / 8; // à retirer après testing
-        textSpeedSpeakerDown = textSpeedSpeakerDown / 8; // à retirer après testing
+        textSpeedSpeakerUp = textSpeedSpeakerDown / 4; // à retirer après testing
+        textSpeedSpeakerDown = textSpeedSpeakerDown / 4; // à retirer après testing
         fontManager.GivingTextFont(randomStory);
         trueAnswer= storyGrid[4, randomStory];
         storyDifficulty = int.Parse(storyGrid[1, randomStory]);
@@ -178,7 +178,7 @@ public class StoryManager : MonoBehaviour
         
         if (isComradeButton == false)
         {
-            soundManager.PlaySound("phoneHangUp");
+            soundManager.PlaySound("phonePickUp");
         }
         if (isComradeButton == true ^ trueAnswer == "Traître")
         {

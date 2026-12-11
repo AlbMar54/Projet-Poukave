@@ -9,6 +9,8 @@ public class SpriteChanger : MonoBehaviour
     public List<Sprite> SpritesList;
     int randomSprite;
     Image image;
+    public SoundManager soundManager;
+    public bool StalineTrueOrFalse;
     void Start()
     {
         image = GetComponent<Image>();
@@ -24,6 +26,11 @@ public class SpriteChanger : MonoBehaviour
     {
         randomSprite = UnityEngine.Random.Range(1, SpritesList.Count);
         image.sprite = SpritesList[randomSprite];
+        if (randomSprite == 2 & StalineTrueOrFalse == true) //vérifie si c'est Staline et il lui fait un bisou
+        {
+            soundManager.PlaySound("kiss");
+        }
+
        Invoke("BaseSprite", 1);
     }
 
