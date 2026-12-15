@@ -41,10 +41,16 @@ public class ScoreCalculator : MonoBehaviour
 
     public void CalculateScore(string CorrectOrIncorrect, int storyDifficulty, int totalStoryDuray)
     {
+        if (score < 0)
+        {
+            score = 0; 
+        }
+
         if (CorrectOrIncorrect == "Correct")
 
         {
-            score = score + ((storyDifficulty*100) * (1 - (timer / (totalStoryDuray/ 1.3f)))); //TOREMOVE
+            
+            score = score + ((storyDifficulty*100) * (1 - (timer / totalStoryDuray)));
             scoreDisplayText.text = "Bonne réponse ! Score : " + score.ToString();
             storyManager.ChangeStory();
             ResetTimer();
@@ -59,9 +65,7 @@ public class ScoreCalculator : MonoBehaviour
 
             if (storyDifficulty == 3)
                 score = score - 150;
-
-            if (score < 0)
-                score = 0;
+                    
 
             scoreDisplayText.text = "Mauvais réponse ! Score : " + score.ToString();
             storyManager.ChangeStory();

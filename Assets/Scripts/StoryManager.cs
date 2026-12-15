@@ -68,7 +68,7 @@ public class StoryManager : MonoBehaviour
             yield return new WaitForSeconds(delayDuration);
             //mettre son dialogue
         }
-        Invoke("ChangeSpeaker", 3);
+        Invoke("ChangeSpeaker", 1.5f);
     }
     public void ChangeSpeaker()
     {
@@ -102,22 +102,21 @@ public class StoryManager : MonoBehaviour
         //print(randomStoryIndex);
         randomStory = storyIndexList[randomStoryIndex];//c'est la LIGNE de l'histoire
         storyIndexList.RemoveAt(randomStoryIndex);
-        //print(randomStory);
+        
+        
         indexSpeakerUp = randomStory;
         indexSpeakerDown = randomStory + 1;//psq le locuteur du bas commence une ligne en dessous
-        //print(indexSpeakerDown);
-        //print(storyGrid.GetLength(0)+" "+ storyGrid.GetLength(1));
-        //print(storyGrid[12, indexSpeakerDown]);
         print("randomStory =" + randomStory);
         textSpeedSpeakerUp = float.Parse(storyGrid[7, indexSpeakerUp]);
         textSpeedSpeakerDown = float.Parse(storyGrid[12, indexSpeakerDown]);
-        textSpeedSpeakerUp = textSpeedSpeakerDown / 4; // à retirer après testing
-        textSpeedSpeakerDown = textSpeedSpeakerDown / 4; // à retirer après testing
+        textSpeedSpeakerUp = textSpeedSpeakerDown / 3.5f; // à retirer après testing
+        textSpeedSpeakerDown = textSpeedSpeakerDown / 3.5f; // à retirer après testing
         fontManager.GivingTextFont(randomStory);
         trueAnswer= storyGrid[4, randomStory];
         storyDifficulty = int.Parse(storyGrid[1, randomStory]);
-        totalStoryDuray = int.Parse(storyGrid[19, randomStory]);
+        totalStoryDuray = int.Parse(storyGrid[23, randomStory]);
         DisplayText();
+        print("DUREE DE L'HISTOIRE POUR NOLWEN : " + totalStoryDuray); //A RETIRER
 
     }
     public void DisplayText()

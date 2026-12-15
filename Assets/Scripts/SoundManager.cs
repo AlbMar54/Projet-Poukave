@@ -9,16 +9,18 @@ public class SoundManager : MonoBehaviour
     // Start is called before the first frame update
     public AudioSource audiosource;
     public ListSoundDatas listSoundDatas;
-    void Start()
+       void Start()
     {
-        
+      PlaySound("Ambiance_theme");
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+       
     }
+
+
 
     public void PlaySound(string soundName)
     {

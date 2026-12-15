@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3293e394d1fbb245b9ddde67ba69b0a, type: 3}
   m_Name: phonePickUp
   m_EditorClassIdentifier: 
-  audioClip: {fileID: 8300000, guid: 389313411f45162499970f36209fc024, type: 3}
+  audioClip: {fileID: 8300000, guid: 6766b486ca208ad4ab3304eefd73d5bb, type: 3}
   name: phonePickUp
