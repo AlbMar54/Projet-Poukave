@@ -6,6 +6,7 @@ public class AnswerChecker : MonoBehaviour
 {
     // Start is called before the first frame update
     public  StoryManager storyManager;
+    public PreciseSoundManager preciseSoundManager;
 
     // Update is called once per frame
     void Update()
@@ -18,12 +19,11 @@ public class AnswerChecker : MonoBehaviour
         if (CorrectOrIncorrect == "Correct")
            
         {
-            print("Bien joué !");
+            preciseSoundManager.PlaySound("glow_sound");
             storyManager.ChangeStory();
         }
         else
         {
-            print("T'es mauvais jack");
             storyManager.ChangeStory();
         }
     }

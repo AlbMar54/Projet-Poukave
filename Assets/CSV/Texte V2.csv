@@ -87,7 +87,7 @@ Les marchandises perdues;3;7;Nolwen;Traître;Ivan;MetalGothic;0,2;Grande;non;Pat
 ;;;;;;;;;;;;;;;JE VOUS ENTENDS, MAL PATRON… JE VAIS DEVOIR RACCROCHER...;0;4;;;;;;;
 ;;;;;;;;;;;;;;;ATTENDS… Pas mes beurres de cacahuète ...;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;*Raccroche*;;4;;;;;;;
-Datcha;3;8;Polina;Traître;anonyme 1;Century;0,2;Petit;non;anonyme 2;Century;0,15;normale;Non;Ce week-end, nous allons à la datcha.;-1;3;;49;30000;;544;49;
+Le déménagement;3;8;Polina;Traître;anonyme 1;Century;0,2;Petit;non;anonyme 2;Century;0,15;normale;Non;Ce week-end, nous allons à la datcha.;-1;3;;49;30000;;544;49;
 ;;;;;;;0,2;;;;;0,15;;;Le 14 ?;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;Oui, vers midi.;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;Vous comptez louer une voiture ?;-1;3;;;;;;;
@@ -116,7 +116,7 @@ L'expédition;2;9;Nolwen;Vrai camarade;Igor;STNizhegorodsky;0,15;Normal;non;Liou
 ;;;;;;;;;;;;;;;Bonne fsshh... ! ;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;fsshh... et à demain.;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;*Raccroche*;;4;;;;;;;
-oncle;1;10;Polina;Traître;anonyme 1;STNizhegorodsky;0,15;Petit;non;anonyme 2;STNizhegorodsky;0,15;Normal;Non;Le manuscrit que je t'ai donné... Tu l'as lu ?;-1;3;;43;10000;;700;64;
+L'oncle communiste;1;10;Polina;Traître;anonyme 1;STNizhegorodsky;0,15;Petit;non;anonyme 2;STNizhegorodsky;0,15;Normal;Non;Le manuscrit que je t'ai donné... Tu l'as lu ?;-1;3;;43;10000;;700;64;
 ;;;;;;;0,15;;;;;0,15;;;Oui, je l'ai lu, mais... Tu vois... Dans ce texte... Il y a tellement de choses effrayantes que c'est difficile d'y croire.;0;4;;;;;;;
 ;;;;;;;;;;;;;;;Mais c'est la vérité.;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;Peut-être, peut-être. Mais si ton oncle était contre le communisme, alors...;0;4;;;;;;;
@@ -143,7 +143,7 @@ les Beatles;2;11;Polina;Traître;Macha;OldNewspaperTypes;0,15;Normal;non;Nina;ST
 ;;;;;;;;;;;;;;;Macha, c'est une radio anglaise. Tu écoutes ça ?;0;4;;;;;;;
 ;;;;;;;;;;;;;;;Nina, c'est un interrogatoire ou quoi ? Tu peux baisser d'un ton ? Personne ne nous écoute !;0;4;;;;;;;
 ;;;;;;;;;;;;;;;*Raccroche*;;4;;;;;;;
-les Français;3;12;Polina;Traître;Larissa;RomanAntique;0,15;moyenne;non;Lenka;Frenchpress;0,15;moyenne;Non;Résultat, on m'a envoyée en stage dans une usine... et c'est des ingénieurs français qui bossent là-bas. Bon, mon français, c'est pas trop ça, j'avais pris anglais à l'école.;1;5;;61;30000;;1111;101;
+Les Français;3;12;Polina;Traître;Larissa;RomanAntique;0,15;moyenne;non;Lenka;Frenchpress;0,15;moyenne;Non;Résultat, on m'a envoyée en stage dans une usine... et c'est des ingénieurs français qui bossent là-bas. Bon, mon français, c'est pas trop ça, j'avais pris anglais à l'école.;1;5;;61;30000;;1111;101;
 ;;;;;;;0,15;;;;;0,15;;;Mais comment tu leur parlais, alors ?;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;J'ai tout de suite capté qu'avec les Français, y a que deux mots à retenir : « ça va, ça va ». Tu répètes ça en boucle, et c'est tout.;0;4;;;;;;;
 ;;;;;;;;;;;;;;;Alors, ils sont comment, les Français ? Ils sont mignons ?;0;4;;;;;;;
@@ -160,7 +160,7 @@ les Français;3;12;Polina;Traître;Larissa;RomanAntique;0,15;moyenne;non;Lenka;F
 ;;;;;;;;;;;;;;;Lenka, tu peux rester ici, mais moi, je me barre. J'en ai marre d'acheter des patates pourries et d'attendre qu'on livre des bas au grand magasin...;1;5;;;;;;;
 ;;;;;;;;;;;;;;;Espèce d'idiote, va !;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;*Raccroche*;;4;;;;;;;
-cinquante roubles;2;8;Polina;Vrai camarade;Vladimir;STNizhegorodsky;0,15;moyenne;non;Vova;STNizhegorodsky;0,15;moyenne;Non;Vova, alors, t'as réfléchi ? T'as fait ton choix ?;0;4;;61;20000;;1135;103;
+Cinquante roubles;2;8;Polina;Vrai camarade;Vladimir;STNizhegorodsky;0,15;moyenne;non;Vova;STNizhegorodsky;0,15;moyenne;Non;Vova, alors, t'as réfléchi ? T'as fait ton choix ?;0;4;;61;20000;;1135;103;
 ;;;;;;;0,15;;;;;0,15;;;Écoute, j’en sais rien…;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;Comment ça, t’en sais rien ? Je te l’ai pourtant expliqué cent fois ! Tu me prêtes 50 roubles. Moi, j’achète 200 paires de chaussettes tchèques. Ensuite, je les revends sous le manteau, en douce, et on se fait 150 roubles de bénéfice net ! Et je te passe la moitié !;1;5;;;;;;;
 ;;;;;;;;;;;;;;;75 roubles seulement ?;-1;3;;;;;;;
@@ -177,7 +177,7 @@ cinquante roubles;2;8;Polina;Vrai camarade;Vladimir;STNizhegorodsky;0,15;moyenne
 ;;;;;;;;;;;;;;;T'as réussi à claquer 50 roubles en un seule soir ?!;0;4;;;;;;;
 ;;;;;;;;;;;;;;;J'ai tout bu…;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;*Raccroche*;;4;;;;;;;
-échecs;1;11;Polina;Vrai camarade;anonyme 3;STNizhegorodsky;0,15;moyenne;non;Vassia;STNizhegorodsky;0,15;moyenne;Non;Bon, Vassia, on reprend.;-1;3;;65;10000;;624;57;
+Echec et mat;1;11;Polina;Vrai camarade;anonyme 3;STNizhegorodsky;0,15;moyenne;non;Vassia;STNizhegorodsky;0,15;moyenne;Non;Bon, Vassia, on reprend.;-1;3;;65;10000;;674;61;
 ;;;;;;;0,15;;;;;0,15;;;Ça marche.;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;Qu’est-ce que t’as dit après E2-E4 ?;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;J’ai dit cavalier G1 en F3.;-1;3;;;;;;;
@@ -195,7 +195,7 @@ cinquante roubles;2;8;Polina;Vrai camarade;Vladimir;STNizhegorodsky;0,15;moyenne
 ;;;;;;;;;;;;;;;Et tes devoirs, au moins, tu les as faits ?;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;Non, pas encore.;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;Cause toujours... Ramasse encore une sale note, et cette fois, c'est sûr, ta mère est convoquée chez le proviseur.;0;4;;;;;;;
-;;;;;;;;;;;;;;;Oh, lâche-moi. Bref, j’y vais, on m’appelle pour manger.;0;4;;;;;;;
+;;;;;;;;;;;;;;;Oh, lâche-moi. Bref, j’y vais, on m’appelle pour manger. La prochaine fois on jouera au jeu de l'oie c'est plus drôle !;0;4;;;;;;;
 ;;;;;;;;;;;;;;;*Raccroche*;;4;;;;;;;
 L’adultère;3;3;Polina;Vrai camarade;l'homme;STNizhegorodsky;0,15;moyenne;non;La femme;STNizhegorodsky;0,15;moyenne;Non;Je suis déjà là. Tu pars ?;-1;3;;63;30000;;333;30;
 ;;;;;;;;;;;;0,15;;;Oui.;-1;3;;;;;;;
@@ -257,7 +257,7 @@ Monologue sur la réconciliation;3;2;Alban;Vrai camarade;Charlie;ManicGermanic;0
 ;;;;;;;;;;;;;;;...;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;La cérémonie a eu lieu hier, sans rite religieux, comme papa l'avait voulu. Il disait que Dieu lui avait pris Alan, et qu'il refusait que Dieu le prenne lui. ;1;5;;;;;;;
 ;;;;;;;;;;;;;;;...;-1;3;;;;;;;
-;;;;;;;;;;;;;;;On a pas pu exaucer la dernière volontée de papa... il voulait être enterré à côté d'Alan, mais sa famille a refusé. Je m'y attendais, tu t'y attendais — comment on pourrait leur en vouloir.;1;5;;;;;;;
+;;;;;;;;;;;;;;;On a pas pu exaucer la dernière volontée de papa... il voulait être enterré à côté d'Alan, mais sa famille a refusé. Je m'y attendais, tu t'y attendais. Comment on pourrait leur en vouloir.;1;5;;;;;;;
 ;;;;;;;;;;;;;;;...;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;C'est dommage que tu sois pas venue. J'ai lu à tous la lettre laissée par papa, elle était émouvante, il t'a dédié un long passage. Une ultime fois, il espérait que tu sois là. ;1;5;;;;;;;
 ;;;;;;;;;;;;;;;...;-1;3;;;;;;;
@@ -273,7 +273,7 @@ Monologue sur la réconciliation;3;2;Alban;Vrai camarade;Charlie;ManicGermanic;0
 ;;;;;;;;;;;;;;;...;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;Ecoute, Ellie, je sais que tu n'as pas juste déposé le téléphone, mais que tu es là, à écouter... Réponds-nous, je t'en prie. Papa est mort et nous voulons tous la réconciliation.;1;5;;;;;;;
 ;;;;;;;;;;;;;;;*Raccroche*;-1;3;;;;;;;
-Le sportif;2;9;Nolwen;Traître;Bobby;Aquifer;0,15;Moyenne;non;Mikhail;STNizhegorodsky;0,15;Moyenne;non;Combien tu mises ?;-1;3;;75;20000;;756;69;
+Le pari;2;9;Nolwen;Traître;Bobby;Aquifer;0,15;Moyenne;non;Mikhail;STNizhegorodsky;0,15;Moyenne;non;Combien tu mises ?;-1;3;;75;20000;;756;69;
 ;;;;;;;0,15;;;;;0,15;;;Je ne sais pas encore.;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;Je peux te jurer que ce sera lui le gagnant !;-1;3;;;;;;;
 ;;;;;;;;;;;;;;;T'en es sûr ? Je n'ai pas envie de perdre encore de l'argent.;0;4;;;;;;;

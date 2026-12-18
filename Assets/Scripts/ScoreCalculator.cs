@@ -11,6 +11,7 @@ public class ScoreCalculator : MonoBehaviour
     int timer;
     public StoryManager storyManager;
     float score = 100;
+    public PreciseSoundManager preciseSoundManager;
 
     // Start is called before the first frame update
     void Start()
@@ -49,7 +50,7 @@ public class ScoreCalculator : MonoBehaviour
         if (CorrectOrIncorrect == "Correct")
 
         {
-            
+            preciseSoundManager.PlaySound("glow_sound");
             score = score + ((storyDifficulty*100) * (1 - (timer / totalStoryDuray)));
             scoreDisplayText.text = "Bonne réponse ! Score : " + score.ToString();
             storyManager.ChangeStory();

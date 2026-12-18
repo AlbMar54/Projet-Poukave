@@ -27,7 +27,9 @@ public class StoryManager : MonoBehaviour
     int storyDifficulty;
     List<int> storyIndexList = new List<int>();
     ActiveSpeaker activeSpeaker = ActiveSpeaker.ActiveSpeakerUp;
-    public SoundManager soundManager;
+    public PreciseSoundManager preciseSoundManager;
+    public RandomSoundManager randomSoundManagerGoulag;
+    public RandomSoundManager randomSoundManagerSpeaking;
 
     // Start is called before the first frame update
     void Start()
@@ -36,6 +38,7 @@ public class StoryManager : MonoBehaviour
         print(storyGrid.GetLength(0) + " " + storyGrid.GetLength(1));
         textSpeakerUp.text = "";
         textSpeakerDown.text = " ";
+        randomSoundManagerSpeaking.RandomSoundWithSetAside(); //on lance le 1er dialogueS
 
         for (int i = 1; i < storyGrid.GetLength(1); i++)
         {
@@ -61,12 +64,13 @@ public class StoryManager : MonoBehaviour
 
     public IEnumerator TestTextDefile(TextMeshProUGUI textMeshProUGUI, string textToDisplay, float delayDuration)
     {
+        
         textMeshProUGUI.text = "";
         foreach (char character in textToDisplay)
         {
             textMeshProUGUI.text += character;
             yield return new WaitForSeconds(delayDuration);
-            //mettre son dialogue
+            
         }
         Invoke("ChangeSpeaker", 1.5f);
     }
@@ -81,12 +85,16 @@ public class StoryManager : MonoBehaviour
                     activeSpeaker = ActiveSpeaker.ActiveSpeakerDown;
                     indexSpeakerUp += 2;
                     DisplayText();
+                    randomSoundManagerSpeaking.StopSound();
+                    randomSoundManagerSpeaking.RandomSoundWithSetAside();
                     break;
 
                 case ActiveSpeaker.ActiveSpeakerDown:
                     activeSpeaker = ActiveSpeaker.ActiveSpeakerUp;
                     indexSpeakerDown += 2;
                     DisplayText();
+                    //randomSoundManagerSpeaking.StopSound();
+                    randomSoundManagerSpeaking.RandomSoundWithSetAside();
                     break;
 
             }
@@ -116,7 +124,6 @@ public class StoryManager : MonoBehaviour
         storyDifficulty = int.Parse(storyGrid[1, randomStory]);
         totalStoryDuray = int.Parse(storyGrid[23, randomStory]);
         DisplayText();
-        print("DUREE DE L'HISTOIRE POUR NOLWEN : " + totalStoryDuray); //A RETIRER
 
     }
     public void DisplayText()
@@ -177,7 +184,8 @@ public class StoryManager : MonoBehaviour
         
         if (isComradeButton == false)
         {
-            soundManager.PlaySound("phonePickUp");
+            preciseSoundManager.PlaySound("phonePickUp");
+            randomSoundManagerGoulag.RandomSoundWithSetAside();
         }
         if (isComradeButton == true ^ trueAnswer == "Traître")
         {

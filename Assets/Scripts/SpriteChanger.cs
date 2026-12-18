@@ -9,7 +9,7 @@ public class SpriteChanger : MonoBehaviour
     public List<Sprite> SpritesList;
     int randomSprite;
     Image image;
-    public SoundManager soundManager;
+    public PreciseSoundManager preciseSoundManager;
     public bool StalineTrueOrFalse;
     void Start()
     {
@@ -28,10 +28,15 @@ public class SpriteChanger : MonoBehaviour
         image.sprite = SpritesList[randomSprite];
         if (randomSprite == 2 & StalineTrueOrFalse == true) //vérifie si c'est Staline et il lui fait un bisou
         {
-            soundManager.PlaySound("kiss");
+            preciseSoundManager.PlaySound("kiss");
         }
 
-       Invoke("BaseSprite", 1);
+        if (randomSprite == 1 & StalineTrueOrFalse == true)
+        {
+            
+        }
+
+        Invoke("BaseSprite", 1);
     }
 
     private void BaseSprite()

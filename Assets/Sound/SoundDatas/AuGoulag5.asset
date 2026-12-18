@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3293e394d1fbb245b9ddde67ba69b0a, type: 3}
   m_Name: AuGoulag5
   m_EditorClassIdentifier: 
-  audioClip: {fileID: 0}
+  audioClip: {fileID: 8300000, guid: 949819a58602dd54baf05b159f274982, type: 3}
   name: AuGoulag5
